@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexandra\\Desktop\\www\\github\\FinancialControlApi\\FinancialControlAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF55647-D291-4BB9-9AA4-42A2A6945ABC}|FinancialControl.Services\\FinancialControl.Services.csproj|c:\\users\\alexandra\\desktop\\www\\github\\financialcontrolapi\\financialcontrolapi\\financialcontrol.services\\services\\transactionservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBF55647-D291-4BB9-9AA4-42A2A6945ABC}|FinancialControl.Services\\FinancialControl.Services.csproj|solutionrelative:financialcontrol.services\\services\\transactionservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D90B2C-5F4E-4BF8-A199-CA16B30F51B0}|FinancialControl.Models\\FinancialControl.Models.csproj|c:\\users\\alexandra\\desktop\\www\\github\\financialcontrolapi\\financialcontrolapi\\financialcontrol.models\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D90B2C-5F4E-4BF8-A199-CA16B30F51B0}|FinancialControl.Models\\FinancialControl.Models.csproj|solutionrelative:financialcontrol.models\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TransactionServices.cs",
+              "DocumentMoniker": "C:\\Users\\Alexandra\\Desktop\\www\\github\\FinancialControlApi\\FinancialControlAPI\\FinancialControl.Services\\Services\\TransactionServices.cs",
+              "RelativeDocumentMoniker": "FinancialControl.Services\\Services\\TransactionServices.cs",
+              "ToolTip": "C:\\Users\\Alexandra\\Desktop\\www\\github\\FinancialControlApi\\FinancialControlAPI\\FinancialControl.Services\\Services\\TransactionServices.cs",
+              "RelativeToolTip": "FinancialControl.Services\\Services\\TransactionServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:56:41.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Alexandra\\Desktop\\www\\github\\FinancialControlApi\\FinancialControlAPI\\FinancialControl.Models\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "FinancialControl.Models\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Alexandra\\Desktop\\www\\github\\FinancialControlApi\\FinancialControlAPI\\FinancialControl.Models\\Entities\\Transaction.cs",
+              "RelativeToolTip": "FinancialControl.Models\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:37:18.594Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
